@@ -97,7 +97,7 @@ function renderFooter() {
         <div><h2>Mantém-te a par</h2><ul>
           <li><a href="${INSTAGRAM}" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
           <li><a href="posts.html">Publicações</a></li>
-          <li><a href="mailto:geral@avancarliberal.pt">geral@avancarliberal.pt</a></li>
+          <li><a href="mailto:avancarliberal@gmail.com">avancarliberal@gmail.com</a></li>
         </ul></div>
       </div>
       <div class="footer-bottom"><p>© ${new Date().getFullYear()} Avançar Liberal</p><p>A liberdade é o princípio. As pessoas são o propósito.</p></div>
