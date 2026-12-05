@@ -154,12 +154,12 @@ img { max-width: 100%; height: auto; display: block; }
 .post-copy time { font-size: .8rem; color: var(--muted); display: block; margin-bottom: .75rem; }
 .post-copy h3 { font-size: 1.25rem; line-height: 1.4; margin-bottom: 1rem; }
 .archive-note { color: var(--muted); font-size: .9rem; margin-top: 2rem; }
-.candidate-feature { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 4rem; align-items: center; padding: 3rem; background: var(--white); border: 1px solid var(--line); }
-.candidate-feature img { width: 100%; aspect-ratio: 30 / 43; object-fit: cover; }
+.candidate-feature { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 4rem; align-items: center; padding: 3rem; background: var(--white); border: 1px solid var(--line); }
+.candidate-feature img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
 .candidate-feature h3 { font-size: clamp(2.2rem, 3vw, 3rem); margin: .4rem 0 1.2rem; }
 .candidate-feature p { font-size: 1.05rem; }
 .candidate-card { min-width: 0; background: var(--white); border: 1px solid var(--line); }
-.candidate-card img { width: 100%; aspect-ratio: 30 / 43; object-fit: cover; transition: transform .2s; }
+.candidate-card img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; transition: transform .2s; }
 .candidate-card:hover img { transform: scale(1.02); }
 .candidate-copy { padding: 1.5rem; }
 .candidate-role { display: block; font: 700 .72rem/1.5 Figtree, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
@@ -200,7 +200,7 @@ img { max-width: 100%; height: auto; display: block; }
   .grid-3, .posts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .position { padding: 2rem; }
   .candidate-feature { grid-template-columns: minmax(0, 1fr); gap: 2rem; padding: 1.7rem; }
-  .candidate-feature img { max-width: 340px; margin-inline: auto; }
+  .candidate-feature img { max-width: 420px; margin-inline: auto; }
 }
 @media (max-width: 650px) {
   .container { width: calc(100% - 2rem); }
