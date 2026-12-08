@@ -152,7 +152,7 @@ img { max-width: 100%; height: auto; display: block; }
 .post-image:hover img { transform: scale(1.02); }
 .post-copy { padding: 1.5rem; }
 .post-copy time { font-size: .8rem; color: var(--muted); display: block; margin-bottom: .75rem; }
-.post-copy h3 { font-size: 1.25rem; line-height: 1.4; margin-bottom: 1rem; }
+.post-copy h3 { font-size: 1.25rem; line-height: 1.4; margin-bottom: 1rem; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .archive-note { color: var(--muted); font-size: .9rem; margin-top: 2rem; }
 .candidate-feature { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 4rem; align-items: center; padding: 3rem; background: var(--white); border: 1px solid var(--line); }
 .candidate-feature img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }

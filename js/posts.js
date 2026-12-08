@@ -11,9 +11,11 @@ async function renderPosts() {
     const posts = [...manifest.posts].sort((a, b) => b.published_at.localeCompare(a.published_at));
     const dateFormat = new Intl.DateTimeFormat("pt-PT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Lisbon" });
     containers.forEach(container => {
-      const limit = Number(container.dataset.limit) || posts.length;
+      const pinned = (container.dataset.shortcodes || "").split(",").map(shortcode => shortcode.trim()).filter(Boolean);
+      const visible = pinned.length ? posts.filter(post => pinned.includes(post.shortcode)) : posts;
+      const limit = Number(container.dataset.limit) || visible.length;
       const fragment = document.createDocumentFragment();
-      posts.slice(0, limit).forEach(post => {
+      visible.slice(0, limit).forEach(post => {
         const media = post.downloaded_media?.[0];
         if (!media || !/^[A-Za-z0-9_-]+\.jpg$/.test(media.file)) {
           throw new Error(`Imagem local inválida para a publicação ${post.shortcode}.`);
