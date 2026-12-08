@@ -4,6 +4,7 @@ const ORGANS = [
 ];
 const ORGAN_SECTIONS = [
   { suffix: "", label: "Início" },
+  { suffix: "-mensagem", label: "Mensagem Inicial" },
   { suffix: "-videos", label: "Vídeos" },
   { suffix: "-equipa", label: "Candidato + Equipa" },
   { suffix: "-meg", label: "MEG" },
