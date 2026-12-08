@@ -40,7 +40,6 @@ function renderHeader() {
             </ul>
           </details></li>`).join("")}
         <li>${navLink("contactos.html", "Contactos")}</li>
-        <li>${navLink("doacoes.html", "Doações", "nav-donate")}</li>
       </ul>
     </nav>`;
   const toggle = header.querySelector(".nav-toggle");
